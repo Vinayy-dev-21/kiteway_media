@@ -789,14 +789,12 @@ __turbopack_context__.s([
     ()=>HeroSection
 ]);
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.5.31_@types+node@22_ec8f8780483aaf79166711281216e79f/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react-jsx-dev-runtime.js [app-ssr] (ecmascript)");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.5.31_@types+node@22_ec8f8780483aaf79166711281216e79f/node_modules/next/dist/shared/lib/app-dynamic.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/node_modules/.pnpm/next@15.5.31_@types+node@22_ec8f8780483aaf79166711281216e79f/node_modules/next/dist/server/route-modules/app-page/vendored/ssr/react.js [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/motion/MotionPrimitives.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Art$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/Art.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/Icons.tsx [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/components/ui/styles.ts [app-ssr] (ecmascript)");
 var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__ = __turbopack_context__.i("[project]/src/data/site.ts [app-ssr] (ecmascript)");
-;
 'use client';
 ;
 ;
@@ -805,47 +803,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$
 ;
 ;
 ;
-;
-const HeroPlaneCanvas = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$shared$2f$lib$2f$app$2d$dynamic$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"])(async ()=>{}, {
-    loadableGenerated: {
-        modules: [
-            "[project]/src/components/hero/HeroPlaneCanvas.tsx [app-client] (ecmascript, next/dynamic entry)"
-        ]
-    },
-    ssr: false
-});
-function hasWebGL() {
-    if ("TURBOPACK compile-time truthy", 1) return false;
-    //TURBOPACK unreachable
-    ;
-}
 function HeroSection() {
     const heroRef = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])(null);
-    const pointer = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useRef"])({
-        x: 0,
-        y: 0
-    });
-    const [canRender3D, setCanRender3D] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
-    const [sceneReady, setSceneReady] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(false);
-    const [inView, setInView] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(true);
-    const [tabVisible, setTabVisible] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useState"])(true);
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["useEffect"])(()=>{
         const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-        const updateMotion = ()=>{
-            setCanRender3D(!reduced.matches && hasWebGL());
-        };
-        updateMotion();
-        reduced.addEventListener('change', updateMotion);
-        const onVisibility = ()=>{
-            setTabVisible(document.visibilityState === 'visible');
-        };
-        document.addEventListener('visibilitychange', onVisibility);
-        const observer = new IntersectionObserver(([entry])=>{
-            if (entry) setInView(entry.isIntersecting);
-        }, {
-            threshold: 0.05
-        });
-        if (heroRef.current) observer.observe(heroRef.current);
         const onScroll = ()=>{
             if (heroRef.current && !reduced.matches) {
                 heroRef.current.style.setProperty('--scroll-depth', `${Math.min(window.scrollY * 0.12, 72)}px`);
@@ -855,9 +816,6 @@ function HeroSection() {
             passive: true
         });
         return ()=>{
-            reduced.removeEventListener('change', updateMotion);
-            document.removeEventListener('visibilitychange', onVisibility);
-            observer.disconnect();
             window.removeEventListener('scroll', onScroll);
         };
     }, []);
@@ -866,12 +824,12 @@ function HeroSection() {
             return;
         }
         const rect = event.currentTarget.getBoundingClientRect();
-        pointer.current.x = ((event.clientX - rect.left) / rect.width - 0.5) * 2;
-        pointer.current.y = ((event.clientY - rect.top) / rect.height - 0.5) * 2;
+        heroRef.current?.style.setProperty('--orbit-x', `${((event.clientX - rect.left) / rect.width - 0.5) * 34}px`);
+        heroRef.current?.style.setProperty('--orbit-y', `${((event.clientY - rect.top) / rect.height - 0.5) * 26}px`);
     }
     function resetHero() {
-        pointer.current.x = 0;
-        pointer.current.y = 0;
+        heroRef.current?.style.removeProperty('--orbit-x');
+        heroRef.current?.style.removeProperty('--orbit-y');
     }
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         id: "home",
@@ -884,49 +842,31 @@ function HeroSection() {
                 className: "pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_78%_46%,#1c0e06_0%,#080808_62%)]"
             }, void 0, false, {
                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                lineNumber: 89,
+                lineNumber: 50,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 "aria-hidden": "true",
                 className: "pointer-events-none absolute right-[-13%] top-[28%] -z-10 aspect-[5/4] w-[105%] opacity-75 md:right-[-6%] md:top-[12%] md:w-[77%] md:opacity-100 lg:right-[-2%] lg:top-[6%] lg:w-[71%] 2xl:right-[1%] motion-safe:translate-y-(--scroll-depth)",
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: `absolute inset-0 transition-opacity duration-700 ${canRender3D && sceneReady ? 'opacity-25' : 'opacity-100'}`,
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Art$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Art"], {
-                            name: "flight",
-                            eager: true,
-                            className: "size-full object-contain mix-blend-screen motion-safe:animate-[sculpture_15s_ease-in-out_infinite] [mask-image:radial-gradient(ellipse_at_57%_47%,black_36%,transparent_75%)]"
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/hero/HeroSection.tsx",
-                            lineNumber: 99,
-                            columnNumber: 11
-                        }, this)
+                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    className: "absolute inset-0 transition-transform duration-700 ease-out [perspective:1150px] motion-safe:[transform:translate3d(var(--orbit-x,0px),var(--orbit-y,0px),0)]",
+                    children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Art$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Art"], {
+                        name: "flight",
+                        eager: true,
+                        className: "size-full object-contain mix-blend-screen motion-safe:animate-[sculpture_15s_ease-in-out_infinite] [mask-image:radial-gradient(ellipse_at_57%_47%,black_36%,transparent_75%)]"
                     }, void 0, false, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 95,
-                        columnNumber: 9
-                    }, this),
-                    canRender3D && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: `absolute inset-0 transition-opacity duration-700 ${sceneReady ? 'opacity-100' : 'opacity-0'}`,
-                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(HeroPlaneCanvas, {
-                            active: inView && tabVisible,
-                            pointer: pointer,
-                            onReady: ()=>setSceneReady(true)
-                        }, void 0, false, {
-                            fileName: "[project]/src/components/hero/HeroSection.tsx",
-                            lineNumber: 111,
-                            columnNumber: 13
-                        }, this)
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 107,
+                        lineNumber: 57,
                         columnNumber: 11
                     }, this)
-                ]
-            }, void 0, true, {
+                }, void 0, false, {
+                    fileName: "[project]/src/components/hero/HeroSection.tsx",
+                    lineNumber: 56,
+                    columnNumber: 9
+                }, this)
+            }, void 0, false, {
                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                lineNumber: 91,
+                lineNumber: 52,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -938,7 +878,7 @@ function HeroSection() {
                         children: "+"
                     }, void 0, false, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 124,
+                        lineNumber: 69,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -946,7 +886,7 @@ function HeroSection() {
                         children: "+"
                     }, void 0, false, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 125,
+                        lineNumber: 70,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -954,13 +894,13 @@ function HeroSection() {
                         children: "+"
                     }, void 0, false, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 126,
+                        lineNumber: 71,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                lineNumber: 120,
+                lineNumber: 65,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -971,7 +911,7 @@ function HeroSection() {
                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HERO_COPY"].tagline
                     }, void 0, false, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 132,
+                        lineNumber: 77,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -984,20 +924,20 @@ function HeroSection() {
                                         className: "size-2 bg-brand shadow-[0_0_16px_#ff6a00]"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 138,
+                                        lineNumber: 83,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HERO_COPY"].eyebrow
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 139,
+                                        lineNumber: 84,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                lineNumber: 137,
+                                lineNumber: 82,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h1", {
@@ -1011,17 +951,17 @@ function HeroSection() {
                                             immediate: true
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                            lineNumber: 145,
+                                            lineNumber: 90,
                                             columnNumber: 17
                                         }, this)
                                     }, line, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 144,
+                                        lineNumber: 89,
                                         columnNumber: 15
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                lineNumber: 142,
+                                lineNumber: 87,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1031,12 +971,12 @@ function HeroSection() {
                                     children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HERO_COPY"].description
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                    lineNumber: 151,
+                                    lineNumber: 96,
                                     columnNumber: 13
                                 }, this)
                             }, void 0, false, {
                                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                lineNumber: 150,
+                                lineNumber: 95,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1047,7 +987,7 @@ function HeroSection() {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HERO_COPY"].primaryCta
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 157,
+                                        lineNumber: 102,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Action"], {
@@ -1056,19 +996,19 @@ function HeroSection() {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HERO_COPY"].secondaryCta
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 158,
+                                        lineNumber: 103,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                lineNumber: 156,
+                                lineNumber: 101,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 136,
+                        lineNumber: 81,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1085,12 +1025,12 @@ function HeroSection() {
                                             className: "size-4 motion-safe:animate-[nudge_2s_ease-in-out_infinite]"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                            lineNumber: 170,
+                                            lineNumber: 115,
                                             columnNumber: 15
                                         }, this)
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 169,
+                                        lineNumber: 114,
                                         columnNumber: 13
                                     }, this),
                                     ' ',
@@ -1098,7 +1038,7 @@ function HeroSection() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                lineNumber: 165,
+                                lineNumber: 110,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -1109,14 +1049,14 @@ function HeroSection() {
                                         children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["HERO_COPY"].modeIndex
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 175,
+                                        lineNumber: 120,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                         className: "h-px w-12 bg-white/25"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                        lineNumber: 176,
+                                        lineNumber: 121,
                                         columnNumber: 13
                                     }, this),
                                     " ",
@@ -1124,25 +1064,25 @@ function HeroSection() {
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                                lineNumber: 174,
+                                lineNumber: 119,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/hero/HeroSection.tsx",
-                        lineNumber: 164,
+                        lineNumber: 109,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/hero/HeroSection.tsx",
-                lineNumber: 129,
+                lineNumber: 74,
                 columnNumber: 7
             }, this)
         ]
     }, void 0, true, {
         fileName: "[project]/src/components/hero/HeroSection.tsx",
-        lineNumber: 82,
+        lineNumber: 43,
         columnNumber: 5
     }, this);
 }
@@ -2250,174 +2190,6 @@ function InteractiveShowcase() {
             }, void 0, false, {
                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
                 lineNumber: 80,
-                columnNumber: 7
-            }, this),
-            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
-                id: "work",
-                className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["wrap"]} ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["section"]}`,
-                children: [
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Reveal"], {
-                        className: "mb-10 flex flex-wrap items-end justify-between gap-5 md:mb-14",
-                        children: [
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Label"], {
-                                        children: "03 / Selected projects"
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 144,
-                                        columnNumber: 13
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                        className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["heading"],
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Words"], {
-                                                text: "Our work"
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 146,
-                                                columnNumber: 15
-                                            }, this),
-                                            " ",
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Words"], {
-                                                text: "speaks.",
-                                                start: 2,
-                                                accent: true
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 146,
-                                                columnNumber: 41
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 145,
-                                        columnNumber: 13
-                                    }, this)
-                                ]
-                            }, void 0, true, {
-                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                lineNumber: 143,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["eyebrow"]} text-muted`,
-                                children: "Concept portfolio / 01—04"
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                lineNumber: 149,
-                                columnNumber: 11
-                            }, this)
-                        ]
-                    }, void 0, true, {
-                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                        lineNumber: 142,
-                        columnNumber: 9
-                    }, this),
-                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "grid gap-x-5 gap-y-10 md:grid-cols-12 md:gap-y-14",
-                        children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["PROJECTS"].map((project, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("article", {
-                                className: i === 0 || i === 3 ? 'md:col-span-7' : 'md:col-span-5',
-                                children: [
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                        onClick: (e)=>showDetail({
-                                                ...project,
-                                                category: `Sample project / ${project.category}`
-                                            }, e.currentTarget),
-                                        "aria-label": `View sample project: ${project.title}`,
-                                        className: "group block w-full cursor-pointer text-left",
-                                        children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "relative block aspect-[1.35] overflow-hidden bg-panel md:aspect-auto md:h-[clamp(260px,30vw,500px)]",
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Art$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Art"], {
-                                                        name: project.image,
-                                                        className: "size-full object-cover transition duration-700 group-hover:scale-105"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 166,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "absolute top-4 left-4 bg-ink px-3 py-2 font-mono text-xs tracking-wider uppercase",
-                                                        children: "Sample project"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 167,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "absolute right-4 bottom-4 grid size-12 place-items-center rounded-full bg-paper text-ink transition group-hover:bg-brand",
-                                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {}, void 0, false, {
-                                                            fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                            lineNumber: 171,
-                                                            columnNumber: 21
-                                                        }, this)
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 170,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 165,
-                                                columnNumber: 17
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "mt-4 flex flex-wrap items-baseline justify-between gap-2",
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "text-3xl font-bold tracking-[-.06em]",
-                                                        children: project.title
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 175,
-                                                        columnNumber: 19
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "font-mono text-sm text-brand uppercase",
-                                                        children: project.category
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 176,
-                                                        columnNumber: 19
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 174,
-                                                columnNumber: 17
-                                            }, this)
-                                        ]
-                                    }, void 0, true, {
-                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 155,
-                                        columnNumber: 15
-                                    }, this),
-                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                        className: "mt-2 max-w-lg text-base leading-relaxed text-muted",
-                                        children: project.copy
-                                    }, void 0, false, {
-                                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 179,
-                                        columnNumber: 15
-                                    }, this)
-                                ]
-                            }, project.title, true, {
-                                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                lineNumber: 154,
-                                columnNumber: 13
-                            }, this))
-                    }, void 0, false, {
-                        fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                        lineNumber: 152,
-                        columnNumber: 9
-                    }, this)
-                ]
-            }, void 0, true, {
-                fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                lineNumber: 141,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$BenefitsSection$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {

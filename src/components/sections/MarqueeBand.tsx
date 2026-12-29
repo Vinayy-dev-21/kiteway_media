@@ -8,7 +8,7 @@ export default function MarqueeBand() {
 
   return (
     <div
-      className="relative isolate flex items-center overflow-hidden border-y border-ink/15 bg-brand py-4 text-ink"
+      className="relative isolate flex items-center overflow-hidden border-y border-ink/15 bg-brand py-2.5 text-ink"
       aria-label="Strategy, Creativity, Innovation, Digital Growth, Brand Experience"
     >
       <div
@@ -21,7 +21,7 @@ export default function MarqueeBand() {
             {MARQUEE_WORDS.map((word, i) => (
               <div key={word} className="flex shrink-0 items-center">
                 <span
-                  className={`px-6 text-[clamp(1.7rem,3vw,3.5rem)] leading-tight font-bold tracking-[-.055em] uppercase md:px-8 ${
+                  className={`px-6 text-[clamp(1.4rem,2.4vw,2.6rem)] leading-tight font-bold tracking-[-.055em] uppercase md:px-8 ${
                     i % 2 ? 'text-transparent [-webkit-text-stroke:1px_#080808]' : ''
                   }`}
                 >

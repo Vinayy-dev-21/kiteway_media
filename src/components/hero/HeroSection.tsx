@@ -1,53 +1,18 @@
 'use client'
 
-import dynamic from 'next/dynamic'
-import { useEffect, useRef, useState, type MouseEvent } from 'react'
+import { useEffect, useRef, type MouseEvent } from 'react'
 import { Action, Words } from '@/components/motion/MotionPrimitives'
 import { Art } from '@/components/ui/Art'
 import { Icon } from '@/components/ui/Icons'
+import MarqueeBand from '@/components/sections/MarqueeBand'
 import { eyebrow, wrap } from '@/components/ui/styles'
 import { HERO_COPY } from '@/data/site'
 
-const HeroPlaneCanvas = dynamic(() => import('./HeroPlaneCanvas'), { ssr: false })
-
-function hasWebGL(): boolean {
-  if (typeof window === 'undefined') return false
-  try {
-    const canvas = document.createElement('canvas')
-    return !!(window.WebGLRenderingContext && (canvas.getContext('webgl2') || canvas.getContext('webgl')))
-  } catch {
-    return false
-  }
-}
-
 export default function HeroSection() {
   const heroRef = useRef<HTMLElement>(null)
-  const pointer = useRef({ x: 0, y: 0 })
-  const [canRender3D, setCanRender3D] = useState(false)
-  const [sceneReady, setSceneReady] = useState(false)
-  const [inView, setInView] = useState(true)
-  const [tabVisible, setTabVisible] = useState(true)
 
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)')
-    const updateMotion = () => {
-      setCanRender3D(!reduced.matches && hasWebGL())
-    }
-    updateMotion()
-    reduced.addEventListener('change', updateMotion)
-
-    const onVisibility = () => {
-      setTabVisible(document.visibilityState === 'visible')
-    }
-    document.addEventListener('visibilitychange', onVisibility)
-
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry) setInView(entry.isIntersecting)
-      },
-      { threshold: 0.05 },
-    )
-    if (heroRef.current) observer.observe(heroRef.current)
 
     const onScroll = () => {
       if (heroRef.current && !reduced.matches) {
@@ -57,9 +22,6 @@ export default function HeroSection() {
     window.addEventListener('scroll', onScroll, { passive: true })
 
     return () => {
-      reduced.removeEventListener('change', updateMotion)
-      document.removeEventListener('visibilitychange', onVisibility)
-      observer.disconnect()
       window.removeEventListener('scroll', onScroll)
     }
   }, [])
@@ -69,13 +31,13 @@ export default function HeroSection() {
       return
     }
     const rect = event.currentTarget.getBoundingClientRect()
-    pointer.current.x = ((event.clientX - rect.left) / rect.width - 0.5) * 2
-    pointer.current.y = ((event.clientY - rect.top) / rect.height - 0.5) * 2
+    heroRef.current?.style.setProperty('--orbit-x', `${((event.clientX - rect.left) / rect.width - 0.5) * 34}px`)
+    heroRef.current?.style.setProperty('--orbit-y', `${((event.clientY - rect.top) / rect.height - 0.5) * 26}px`)
   }
 
   function resetHero() {
-    pointer.current.x = 0
-    pointer.current.y = 0
+    heroRef.current?.style.removeProperty('--orbit-x')
+    heroRef.current?.style.removeProperty('--orbit-y')
   }
 
   return (
@@ -84,7 +46,7 @@ export default function HeroSection() {
       ref={heroRef}
       onMouseMove={moveHero}
       onMouseLeave={resetHero}
-      className="relative isolate overflow-hidden"
+      className="relative isolate flex min-h-[100svh] flex-col justify-between overflow-hidden lg:h-[100svh]"
     >
       <div className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_78%_46%,#1c0e06_0%,#080808_62%)]" />
 
@@ -92,29 +54,13 @@ export default function HeroSection() {
         aria-hidden="true"
         className="pointer-events-none absolute right-[-13%] top-[28%] -z-10 aspect-[5/4] w-[105%] opacity-75 md:right-[-6%] md:top-[12%] md:w-[77%] md:opacity-100 lg:right-[-2%] lg:top-[6%] lg:w-[71%] 2xl:right-[1%] motion-safe:translate-y-(--scroll-depth)"
       >
-        <div
-          className={`absolute inset-0 transition-opacity duration-700 ${canRender3D && sceneReady ? 'opacity-25' : 'opacity-100'
-            }`}
-        >
+        <div className="absolute inset-0 transition-transform duration-700 ease-out [perspective:1150px] motion-safe:[transform:translate3d(var(--orbit-x,0px),var(--orbit-y,0px),0)]">
           <Art
             name="flight"
             eager
             className="size-full object-contain mix-blend-screen motion-safe:animate-[sculpture_15s_ease-in-out_infinite] [mask-image:radial-gradient(ellipse_at_57%_47%,black_36%,transparent_75%)]"
           />
         </div>
-
-        {canRender3D && (
-          <div
-            className={`absolute inset-0 transition-opacity duration-700 ${sceneReady ? 'opacity-100' : 'opacity-0'
-              }`}
-          >
-            <HeroPlaneCanvas
-              active={inView && tabVisible}
-              pointer={pointer}
-              onReady={() => setSceneReady(true)}
-            />
-          </div>
-        )}
       </div>
 
       <div
@@ -127,7 +73,7 @@ export default function HeroSection() {
       </div>
 
       <div
-        className={`${wrap} flex min-h-[100svh] flex-col justify-between pb-4 pt-[88px] md:pb-5 md:pt-[96px]`}
+        className={`${wrap} flex flex-1 flex-col justify-between pb-3 pt-[84px] md:pb-4 md:pt-[92px]`}
       >
         <p className={`${eyebrow} absolute top-[92px] right-19 hidden text-muted xl:block`}>
           {HERO_COPY.tagline}
@@ -139,7 +85,7 @@ export default function HeroSection() {
             <span>{HERO_COPY.eyebrow}</span>
           </div>
 
-          <h1 className="font-display text-[clamp(2.4rem,8vw,4.8rem)] leading-[.89] font-bold tracking-[-.079em] sm:text-[clamp(3.1rem,7.2vw,6rem)] lg:text-[clamp(3.6rem,5.6vw,6.6rem)]">
+          <h1 className="font-display text-[clamp(2.3rem,7.5vw,4.5rem)] leading-[.89] font-bold tracking-[-.079em] sm:text-[clamp(2.9rem,6.6vw,5.4rem)] lg:text-[clamp(3.2rem,4.9vw,5.8rem)]">
             {HERO_COPY.headlineLines.map((line, index) => (
               <span key={line} className="block overflow-hidden pb-[.05em]">
                 <Words text={line} start={index * 2} accent={index === 3} immediate />
@@ -177,6 +123,8 @@ export default function HeroSection() {
           </div>
         </div>
       </div>
+
+      <MarqueeBand />
     </section>
   )
 }

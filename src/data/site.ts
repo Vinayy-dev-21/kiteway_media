@@ -71,46 +71,60 @@ export const MARQUEE_WORDS = [
 
 export const SERVICES: ServiceItem[] = [
   {
-    id: '0',
-    title: 'Digital Marketing',
-    copy: 'Campaigns built around the right audience, the right channels, and results you can measure.',
-    extended:
-      'From channel planning to paid campaigns and ongoing optimization, we build a clear path from first impression to action.',
-  },
-  {
     id: '1',
     title: 'Social Media Management',
-    copy: 'Build a recognizable voice and give your audience a reason to keep coming back.',
+    copy: 'Build your online presence with platform-native content calendars and consistent community growth.',
     extended:
       'We shape content calendars, create platform-native posts, and use audience feedback to improve what goes out next.',
   },
   {
-    id: '2',
-    title: 'Search Engine Optimization',
-    copy: 'Get found by the people who are already looking for what you do.',
+    id: '5',
+    title: 'Creative Content Production',
+    copy: 'Create content that connects — including wedding content creation and travel content creation.',
     extended:
-      'We look at technical health, search intent, and content opportunities to create an actionable organic growth plan.',
+      'From concept and scripting to production and editing, we create still and moving content designed for brands, weddings, and travel.',
   },
   {
     id: '3',
-    title: 'Branding & Graphic Design',
-    copy: 'Distinct identities that make you unmistakable, wherever you show up.',
+    title: 'Branding & Design',
+    copy: 'Build a memorable identity with distinct visual systems and logo design.',
     extended:
       'We turn positioning into a visual language, with identity systems, art direction, and guidelines that hold up in the real world.',
   },
   {
-    id: '4',
-    title: 'Website Design & Development',
-    copy: 'Fast, thoughtful digital experiences that make every click count.',
+    id: '0',
+    title: 'Performance Marketing',
+    copy: 'Turn clicks into customers with targeted digital campaigns and measurable ROI.',
     extended:
-      'We connect UX, visual design, and development to build accessible sites that work across devices.',
+      'From channel planning to paid campaigns and ongoing optimization, we build a clear path from first impression to action.',
+  },
+  {
+    id: '4',
+    title: 'Website & SEO',
+    copy: 'Get discovered online with fast, thoughtful websites and organic search growth.',
+    extended:
+      'We connect UX, visual design, development, and technical SEO to build accessible sites that rank and convert across devices.',
+  },
+  {
+    id: '2',
+    title: 'Influencer Marketing',
+    copy: 'Connect brands with audiences through authentic creator partnerships and campaigns.',
+    extended:
+      'We match your brand with the right creators, manage campaign deliverables, and track reach and engagement.',
   },
   {
     id: '5',
-    title: 'Content & Video Production',
-    copy: 'Stories with a point of view, made to move across screens and formats.',
+    title: 'Wedding Content Creation',
+    copy: 'Candid, story-driven reels and behind-the-scenes wedding coverage.',
     extended:
-      'From concept and scripting to production and editing, we create still and moving content designed for its intended channel.',
+      'We capture authentic, ready-to-share vertical video and editorial moments so every celebration lives on beautifully.',
+  },
+  {
+    id: '3',
+    title: 'Travel Content Creation',
+    copy: 'Visual storytelling for destinations, hospitality, and travel brands.',
+    extended:
+      'From destination reels to resort and experience campaigns, we craft travel content that inspires audiences to book and explore.',
   },
 ]
 
@@ -180,6 +194,10 @@ export const STAGES: StageItem[] = [
   {
     title: 'Grow',
     copy: 'Measure results, refine the strategy, and build on what works.',
+  },
+  {
+    title: 'Scale',
+    copy: 'Double down on winning channels, expand reach, and compound long-term brand growth.',
   },
 ]
 

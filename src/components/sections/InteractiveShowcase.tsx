@@ -19,9 +19,7 @@ import {
   wrap,
 } from '@/components/ui/styles'
 import { CONTACT_DETAILS, PROJECTS, SERVICES } from '@/data/site'
-import BenefitsSection from './BenefitsSection'
 import ProcessSection from './ProcessSection'
-import TestimonialsSection from './TestimonialsSection'
 
 type Detail = {
   title: string
@@ -77,23 +75,26 @@ export default function InteractiveShowcase() {
 
   return (
     <>
-      <section id="services" className={`${section} border-y border-white/10 bg-panel`}>
+      <section
+        id="services"
+        className="flex min-h-[100svh] scroll-mt-20 items-start border-y border-white/10 bg-panel pt-18 pb-4 lg:h-[100svh] lg:pt-18 lg:pb-4"
+      >
         <div className={wrap}>
-          <Reveal className="mb-12 flex flex-wrap items-end justify-between gap-7 md:mb-16">
+          <Reveal className="mb-4 flex flex-wrap items-end justify-between gap-4 md:mb-5">
             <div>
               <Label>02 / What we do</Label>
-              <h2 className={heading}>
-                <Words text="Creative solutions." />
+              <h2 className="text-[clamp(2rem,4vw,4.2rem)] leading-[.9] font-bold tracking-[-.075em] uppercase">
+                <Words text="Creative solutions." immediate />
                 <br />
-                <Words text="Real growth." start={2} accent />
+                <Words text="Real growth." start={2} accent immediate />
               </h2>
             </div>
             <p className="max-w-[290px] text-base leading-relaxed text-muted">
-              Six disciplines, one direction: work that moves your brand forward.
+              Eight disciplines, one direction: work that moves your brand forward.
             </p>
           </Reveal>
 
-          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-12">
+          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-4 lg:auto-rows-fr">
             {SERVICES.map((item, i) => (
               <button
                 key={item.title}
@@ -113,23 +114,21 @@ export default function InteractiveShowcase() {
                     e.currentTarget,
                   )
                 }
-                className={`group relative flex min-h-64 cursor-pointer flex-col items-start justify-between overflow-hidden border border-white/15 bg-ink p-6 text-left transition duration-300 hover:border-brand hover:shadow-[0_0_32px_#ff6a0020] md:p-8 motion-safe:[transform:perspective(900px)_rotateX(var(--tilt-x,0deg))_rotateY(var(--tilt-y,0deg))] ${
-                  i === 0 || i === 5 ? 'lg:col-span-5' : i === 1 || i === 4 ? 'lg:col-span-4' : 'lg:col-span-3'
-                }`}
+                className="group relative flex h-full cursor-pointer flex-col items-start justify-between overflow-hidden border border-white/15 bg-ink p-4 text-left transition duration-300 hover:border-brand hover:shadow-[0_0_32px_#ff6a0020] motion-safe:[transform:perspective(900px)_rotateX(var(--tilt-x,0deg))_rotateY(var(--tilt-y,0deg))]"
               >
                 <span className="flex w-full items-start justify-between text-brand">
-                  <Icon kind={item.id} className="size-10 transition duration-300 group-hover:-translate-y-1 group-hover:rotate-6" />
+                  <Icon kind={item.id} className="size-8 transition duration-300 group-hover:-translate-y-1 group-hover:rotate-6" />
                   <span className={eyebrow}>0{i + 1}</span>
                 </span>
-                <span className="mt-8 block w-full pr-10">
-                  <span className="block text-2xl leading-tight font-bold tracking-[-.045em] uppercase">
+                <span className="mt-3 block w-full pr-10">
+                  <span className="block text-xl leading-tight font-bold tracking-[-.045em] uppercase">
                     {item.title}
                   </span>
-                  <span className="mt-2 block max-w-[360px] text-[15px] leading-relaxed text-muted">
+                  <span className="mt-1.5 block text-sm leading-snug text-muted">
                     {item.copy}
                   </span>
                 </span>
-                <span className="absolute right-5 bottom-5 grid size-10 place-items-center rounded-full border border-white/20 transition group-hover:border-brand group-hover:bg-brand group-hover:text-ink">
+                <span className="absolute right-4 bottom-4 grid size-9 place-items-center rounded-full border border-white/20 transition group-hover:border-brand group-hover:bg-brand group-hover:text-ink">
                   <Icon className="size-4" />
                 </span>
               </button>
@@ -138,7 +137,7 @@ export default function InteractiveShowcase() {
         </div>
       </section>
 
-      <section id="work" className={`${wrap} ${section}`}>
+      {/* <section id="work" className={`${wrap} ${section}`}>
         <Reveal className="mb-10 flex flex-wrap items-end justify-between gap-5 md:mb-14">
           <div>
             <Label>03 / Selected projects</Label>
@@ -180,35 +179,42 @@ export default function InteractiveShowcase() {
             </article>
           ))}
         </div>
-      </section>
+      </section> */}
 
-      <BenefitsSection />
       <ProcessSection />
-      <TestimonialsSection />
 
-      <section id="contact" className={`${section} relative isolate overflow-hidden`}>
+      <section
+        id="contact"
+        className="relative isolate flex min-h-[100svh] scroll-mt-20 items-start overflow-hidden pt-18 pb-4 lg:h-[100svh] lg:pt-18 lg:pb-4"
+      >
         <div
           ref={contactArt}
-          className="pointer-events-none absolute -left-[12%] bottom-0 -z-10 w-[105%] lg:w-[65%] motion-safe:translate-y-(--contact-depth)"
+          className="pointer-events-none absolute -left-[12%] bottom-0 -z-10 w-[105%] opacity-50 lg:w-[65%] motion-safe:translate-y-(--contact-depth)"
         >
           <Art
             name="flight"
-            className="w-full opacity-65 mix-blend-screen [mask-image:radial-gradient(ellipse,black_28%,transparent_70%)]"
+            className="w-full mix-blend-screen [mask-image:radial-gradient(ellipse,black_28%,transparent_70%)]"
           />
         </div>
 
-        <div className={`${wrap} grid gap-10 lg:grid-cols-[1fr_.85fr] lg:gap-16`}>
-          <Reveal>
-            <Label>07 / Contact</Label>
-            <h2 className="text-[clamp(2.65rem,6.1vw,6.7rem)] leading-[.9] font-bold tracking-[-.075em] uppercase">
-              <Words text="Have a big idea?" />
+        <div className={`${wrap} grid w-full gap-8 lg:grid-cols-[1fr_1fr] lg:items-center lg:gap-8`}>
+          <div>
+            <div className="mb-4 flex flex-wrap items-center gap-4">
+              <Label>06 / Contact</Label>
+              <span className="inline-flex items-center gap-2 rounded-full border border-brand/40 bg-brand/10 px-3 py-1 font-mono text-[11px] tracking-widest text-brand uppercase">
+                <span className="size-1.5 rounded-full bg-brand motion-safe:animate-pulse" />
+                Accepting new projects
+              </span>
+            </div>
+            <h2 className="text-[clamp(2.2rem,4.6vw,4.8rem)] leading-[.9] font-bold tracking-[-.075em] uppercase">
+              <Words text="Have a big idea?" immediate />
               <br />
-              <Words text="Let’s make it happen." start={4} accent />
+              <Words text="Let’s make it happen." start={4} accent immediate />
             </h2>
-            <p className="mt-6 max-w-md text-lg leading-relaxed text-paper">
+            <p className="mt-4 max-w-md text-base leading-relaxed text-paper md:text-lg">
               Tell us what you’re building. Let’s create something extraordinary together.
             </p>
-            <dl className="mt-8 grid max-w-md grid-cols-2 gap-x-5 gap-y-3 border-t border-white/25 pt-5 text-sm text-paper">
+            <dl className="mt-5 grid w-full max-w-xl gap-2 text-sm text-paper">
               {CONTACT_DETAILS.map((item, i) => (
                 <motion.div
                   key={item.label}
@@ -216,28 +222,25 @@ export default function InteractiveShowcase() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, amount: 0.1 }}
                   transition={{ duration: 0.65, delay: reduced ? 0 : 0.17 + i * 0.085 }}
-                  className="group/contact"
+                  className="group/contact flex items-center justify-between gap-4 border border-white/25 bg-ink/80 px-4 py-2.5 backdrop-blur-sm transition-all duration-300 hover:border-brand hover:bg-brand/15 hover:shadow-[0_0_24px_#ff6a0020]"
                 >
-                  <dt className="font-mono text-brand uppercase transition-colors duration-300 group-hover/contact:text-[#ff9850]">
+                  <dt className="font-mono text-xs tracking-[.16em] text-brand uppercase transition-colors duration-300 group-hover/contact:text-[#ff9850]">
                     {item.label}
                   </dt>
-                  <dd className="mt-1">
-                    {!item.isPlaceholderLink ? (
-                      item.value
-                    ) : (
-                      <span className="relative inline-block after:absolute after:inset-x-0 after:bottom-0 after:h-px after:origin-left after:scale-x-0 after:bg-brand after:transition-transform after:duration-300 group-hover/contact:after:scale-x-100">
-                        {item.value}
-                      </span>
+                  <dd className="flex items-center gap-2 font-medium text-paper/90 transition-colors duration-300 group-hover/contact:text-paper">
+                    <span>{item.value}</span>
+                    {item.isPlaceholderLink && (
+                      <Icon className="size-3.5 text-brand transition-transform duration-300 group-hover/contact:translate-x-0.5 group-hover/contact:-translate-y-0.5" />
                     )}
                   </dd>
                 </motion.div>
               ))}
             </dl>
-          </Reveal>
+          </div>
 
           <form
             onSubmit={submit}
-            className="grid gap-4 border border-white/20 bg-panel/95 p-5 transition-[transform,border-color,box-shadow] duration-500 hover:border-brand/40 hover:shadow-[0_16px_60px_#0008] sm:grid-cols-2 md:p-8 motion-safe:hover:-translate-y-0.5"
+            className="relative grid gap-3 border border-white/20 bg-panel/90 p-5 backdrop-blur-md transition-[transform,border-color,box-shadow] duration-500 hover:border-brand/50 hover:shadow-[0_16px_60px_#ff6a0018] sm:grid-cols-2 md:p-6"
           >
             {[
               ['Full Name', 'name', 'text', 'name', 'Your name', true],
@@ -251,9 +254,9 @@ export default function InteractiveShowcase() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.1 }}
                 transition={{ duration: 0.65, delay: reduced ? 0 : 0.1 + i * 0.07 }}
-                className={field}
+                className="group/field relative grid min-w-0 gap-1"
               >
-                <span className={fieldLabel}>
+                <span className="font-mono text-[11px] tracking-[.15em] text-muted uppercase transition-colors duration-300 group-focus-within/field:text-brand">
                   {label}
                   {required ? ' *' : ''}
                 </span>
@@ -263,7 +266,7 @@ export default function InteractiveShowcase() {
                   autoComplete={String(auto)}
                   placeholder={String(placeholder)}
                   required={Boolean(required)}
-                  className={control}
+                  className="min-h-10 w-full min-w-0 border-0 border-b border-white/25 bg-transparent px-0 py-1.5 text-base text-paper transition-colors duration-300 placeholder:text-white/30 focus:border-brand focus:outline-none"
                 />
               </motion.label>
             ))}
@@ -273,16 +276,18 @@ export default function InteractiveShowcase() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.65, delay: reduced ? 0 : 0.38 }}
-              className={`${field} sm:col-span-2`}
+              className="group/field relative grid min-w-0 gap-1 sm:col-span-2"
             >
-              <span className={fieldLabel}>Service Required *</span>
+              <span className="font-mono text-[11px] tracking-[.15em] text-muted uppercase transition-colors duration-300 group-focus-within/field:text-brand">
+                Service Required *
+              </span>
               <span className="relative block">
                 <select
                   required
                   name="service"
                   value={service}
                   onChange={(e) => setService(e.target.value)}
-                  className={`${control} peer appearance-none pr-10`}
+                  className="peer min-h-10 w-full min-w-0 appearance-none border-0 border-b border-white/25 bg-transparent px-0 py-1.5 pr-8 text-base text-paper transition-colors duration-300 focus:border-brand focus:outline-none [&>option]:bg-panel [&>option]:text-paper"
                 >
                   <option value="" disabled>
                     Select a service
@@ -294,7 +299,7 @@ export default function InteractiveShowcase() {
                 </select>
                 <Icon
                   kind="chevron"
-                  className="pointer-events-none absolute top-1/2 right-3 -translate-y-1/2 transition-[rotate,color] duration-300 peer-focus:text-brand peer-open:rotate-180"
+                  className="pointer-events-none absolute top-1/2 right-0 -translate-y-1/2 transition-[rotate,color] duration-300 peer-focus:text-brand peer-open:rotate-180"
                 />
               </span>
             </motion.label>
@@ -304,15 +309,17 @@ export default function InteractiveShowcase() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.1 }}
               transition={{ duration: 0.65, delay: reduced ? 0 : 0.45 }}
-              className={`${field} sm:col-span-2`}
+              className="group/field relative grid min-w-0 gap-1 sm:col-span-2"
             >
-              <span className={fieldLabel}>Project Description *</span>
+              <span className="font-mono text-[11px] tracking-[.15em] text-muted uppercase transition-colors duration-300 group-focus-within/field:text-brand">
+                Project Description *
+              </span>
               <textarea
                 name="description"
                 required
-                rows={4}
+                rows={2}
                 placeholder="A little about what you have in mind…"
-                className={`${control} resize-y p-3`}
+                className="w-full min-w-0 resize-none border-0 border-b border-white/25 bg-transparent px-0 py-1.5 text-base text-paper transition-colors duration-300 placeholder:text-white/30 focus:border-brand focus:outline-none"
               />
             </motion.label>
 
