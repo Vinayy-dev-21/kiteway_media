@@ -1,8 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 @import 'tailwindcss';
 
-@theme inline {
-  --font-display: var(--font-space-grotesk), sans-serif;
-  --font-mono: var(--font-ibm-plex-mono), monospace;
+@theme {
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
   --color-ink: #080808;
   --color-panel: #121212;
   --color-brand: #ff6a00;
