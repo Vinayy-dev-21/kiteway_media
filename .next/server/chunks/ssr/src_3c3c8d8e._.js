@@ -1369,16 +1369,37 @@ function SiteChrome() {
                 },
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["wrap"]} grid min-h-[78px] grid-cols-[1fr_auto] items-center lg:grid-cols-[1fr_auto_1fr]`,
+                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["wrap"]} flex min-h-[78px] items-center justify-between gap-4 lg:grid lg:grid-cols-[1fr_auto_1fr]`,
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "justify-self-start",
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Logo"], {}, void 0, false, {
-                                    fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                    lineNumber: 165,
-                                    columnNumber: 13
-                                }, this)
-                            }, void 0, false, {
+                                className: "flex items-center gap-3 lg:justify-self-start",
+                                children: [
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
+                                        ref: menuButton,
+                                        className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"]} lg:hidden`,
+                                        "aria-label": menu ? 'Close navigation' : 'Open navigation',
+                                        "aria-controls": "mobile-nav",
+                                        "aria-expanded": menu,
+                                        onClick: ()=>setMenu(!menu),
+                                        children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
+                                            kind: menu ? 'close' : 'menu'
+                                        }, void 0, false, {
+                                            fileName: "[project]/src/components/layout/SiteChrome.tsx",
+                                            lineNumber: 173,
+                                            columnNumber: 15
+                                        }, this)
+                                    }, void 0, false, {
+                                        fileName: "[project]/src/components/layout/SiteChrome.tsx",
+                                        lineNumber: 165,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Logo"], {}, void 0, false, {
+                                        fileName: "[project]/src/components/layout/SiteChrome.tsx",
+                                        lineNumber: 175,
+                                        columnNumber: 13
+                                    }, this)
+                                ]
+                            }, void 0, true, {
                                 fileName: "[project]/src/components/layout/SiteChrome.tsx",
                                 lineNumber: 164,
                                 columnNumber: 11
@@ -1396,57 +1417,38 @@ function SiteChrome() {
                                                 className: `absolute inset-x-0 bottom-1.5 h-px origin-left bg-brand transition-transform group-hover:scale-x-100 ${active === id ? 'scale-x-100' : 'scale-x-0'}`
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                                lineNumber: 178,
+                                                lineNumber: 188,
                                                 columnNumber: 17
                                             }, this)
                                         ]
                                     }, id, true, {
                                         fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                        lineNumber: 169,
+                                        lineNumber: 179,
                                         columnNumber: 15
                                     }, this))
                             }, void 0, false, {
                                 fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                lineNumber: 167,
+                                lineNumber: 177,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "#contact",
                                 onMouseMove: onMouseMove,
                                 onMouseLeave: onMouseLeave,
-                                className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["orangeButton"]} ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["motionButton"]} hidden min-h-11 gap-3 px-5 lg:inline-flex lg:justify-self-end`,
+                                className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["orangeButton"]} ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["motionButton"]} inline-flex shrink-0 whitespace-nowrap max-lg:!min-h-8 max-lg:!gap-1.5 max-lg:!px-3 max-lg:!py-1 max-lg:!text-[11px] lg:min-h-11 lg:justify-self-end lg:gap-3 lg:px-5 lg:text-[14px]`,
                                 children: [
                                     "LET’S TALK ",
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
                                         className: `size-4 ${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["motionArrow"]}`
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                        lineNumber: 192,
+                                        lineNumber: 202,
                                         columnNumber: 24
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                lineNumber: 186,
-                                columnNumber: 11
-                            }, this),
-                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
-                                ref: menuButton,
-                                className: `${__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["round"]} lg:hidden`,
-                                "aria-label": menu ? 'Close navigation' : 'Open navigation',
-                                "aria-controls": "mobile-nav",
-                                "aria-expanded": menu,
-                                onClick: ()=>setMenu(!menu),
-                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["Icon"], {
-                                    kind: menu ? 'close' : 'menu'
-                                }, void 0, false, {
-                                    fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                    lineNumber: 202,
-                                    columnNumber: 13
-                                }, this)
-                            }, void 0, false, {
-                                fileName: "[project]/src/components/layout/SiteChrome.tsx",
-                                lineNumber: 194,
+                                lineNumber: 196,
                                 columnNumber: 11
                             }, this)
                         ]

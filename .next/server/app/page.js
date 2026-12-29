@@ -1,7 +1,7 @@
 var R=require("../chunks/ssr/[turbopack]_runtime.js")("server/app/page.js")
 R.c("server/chunks/ssr/7525d_next_dist_1177f24b._.js")
 R.c("server/chunks/ssr/[root-of-the-server]__7f148858._.js")
-R.c("server/chunks/ssr/[root-of-the-server]__d43fb066._.js")
+R.c("server/chunks/ssr/_16ebd422._.js")
 R.c("server/chunks/ssr/7525d_next_dist_client_components_d26fe657._.js")
 R.c("server/chunks/ssr/7525d_next_dist_client_components_builtin_forbidden_5d125284.js")
 R.c("server/chunks/ssr/7525d_next_dist_client_components_builtin_unauthorized_8e63e507.js")

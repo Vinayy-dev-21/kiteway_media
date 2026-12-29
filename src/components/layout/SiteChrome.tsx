@@ -160,8 +160,18 @@ export default function SiteChrome() {
           }
         }}
       >
-        <div className={`${wrap} grid min-h-[78px] grid-cols-[1fr_auto] items-center lg:grid-cols-[1fr_auto_1fr]`}>
-          <div className="justify-self-start">
+        <div className={`${wrap} flex min-h-[78px] items-center justify-between gap-4 lg:grid lg:grid-cols-[1fr_auto_1fr]`}>
+          <div className="flex items-center gap-3 lg:justify-self-start">
+            <button
+              ref={menuButton}
+              className={`${round} lg:hidden`}
+              aria-label={menu ? 'Close navigation' : 'Open navigation'}
+              aria-controls="mobile-nav"
+              aria-expanded={menu}
+              onClick={() => setMenu(!menu)}
+            >
+              <Icon kind={menu ? 'close' : 'menu'} />
+            </button>
             <Logo />
           </div>
           <nav aria-label="Main navigation" className="hidden items-center gap-7 lg:flex xl:gap-9">
@@ -187,20 +197,10 @@ export default function SiteChrome() {
             href="#contact"
             onMouseMove={onMouseMove}
             onMouseLeave={onMouseLeave}
-            className={`${orangeButton} ${motionButton} hidden min-h-11 gap-3 px-5 lg:inline-flex lg:justify-self-end`}
+            className={`${orangeButton} ${motionButton} inline-flex shrink-0 whitespace-nowrap max-lg:!min-h-8 max-lg:!gap-1.5 max-lg:!px-3 max-lg:!py-1 max-lg:!text-[11px] lg:min-h-11 lg:justify-self-end lg:gap-3 lg:px-5 lg:text-[14px]`}
           >
             LET’S TALK <Icon className={`size-4 ${motionArrow}`} />
           </a>
-          <button
-            ref={menuButton}
-            className={`${round} lg:hidden`}
-            aria-label={menu ? 'Close navigation' : 'Open navigation'}
-            aria-controls="mobile-nav"
-            aria-expanded={menu}
-            onClick={() => setMenu(!menu)}
-          >
-            <Icon kind={menu ? 'close' : 'menu'} />
-          </button>
         </div>
 
         <nav
