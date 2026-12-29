@@ -1,0 +1,10 @@
+{
+  "description": "Showcases Kiteway Media’s digital marketing, branding, design, and web development services, helping businesses explore creative solutions and start a project.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
