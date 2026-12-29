@@ -1,0 +1,23 @@
+{
+  "pages": {
+    "/page": [
+      "static/chunks/[root-of-the-server]__9c01f2f9._.css",
+      "static/chunks/7525d_next_dist_c2c64a8e._.js",
+      "static/chunks/src_app_layout_tsx_6e7872d9._.js",
+      "static/chunks/7525d_next_dist_client_components_builtin_global-error_da1a0579.js",
+      "static/chunks/src_components_hero_HeroPlaneCanvas_tsx_d3653bbb._.js",
+      "static/chunks/src_748e1eef._.js",
+      "static/chunks/node_modules__pnpm_da648b18._.js",
+      "static/chunks/src_app_page_tsx_da1a0579._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_785efd1e._.js",
+      "static/chunks/7525d_next_dist_compiled_react-dom_04e24d71._.js",
+      "static/chunks/7525d_next_dist_compiled_next-devtools_index_bf9f6f28.js",
+      "static/chunks/7525d_next_dist_compiled_7ffc1fa5._.js",
+      "static/chunks/7525d_next_dist_client_af65f17b._.js",
+      "static/chunks/7525d_next_dist_cfd94002._.js",
+      "static/chunks/69652_@swc_helpers_cjs_77b72907._.js",
+      "static/chunks/_a0ff3932._.js",
+      "static/chunks/turbopack-_2ce83481._.js"
+    ]
+  }
+}

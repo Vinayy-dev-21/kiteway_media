@@ -1,0 +1,32 @@
+{
+  "..\\node_modules\\.pnpm\\@react-three+drei@10.7.9_@r_2799a8ff98cc3d0aef7f19b094be71bc\\node_modules\\@react-three\\drei\\core\\VideoTexture.js -> hls.js": {
+    "id": null,
+    "files": []
+  },
+  "..\\node_modules\\.pnpm\\@react-three+drei@10.7.9_@r_2799a8ff98cc3d0aef7f19b094be71bc\\node_modules\\@react-three\\drei\\web\\FaceLandmarker.js -> @mediapipe/tasks-vision": {
+    "id": null,
+    "files": []
+  },
+  "..\\node_modules\\.pnpm\\next@15.5.31_@types+node@22_ec8f8780483aaf79166711281216e79f\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 2055,
+    "files": [
+      "static/chunks/55.623d17ff92faf380.js"
+    ]
+  },
+  "..\\node_modules\\.pnpm\\next@15.5.31_@types+node@22_ec8f8780483aaf79166711281216e79f\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 7602,
+    "files": [
+      "static/chunks/602.8a47575497ae061d.js"
+    ]
+  },
+  "components\\hero\\HeroSection.tsx -> ./HeroPlaneCanvas": {
+    "id": 348,
+    "files": [
+      "static/chunks/479f18de.28ea0b789ca49301.js",
+      "static/chunks/01826c6a.bd7414e3bb0263c0.js",
+      "static/chunks/d1388f27.f1a3af17517f8b78.js",
+      "static/chunks/918.e696b0dec602b97b.js",
+      "static/chunks/348.50b0a4235f8bccef.js"
+    ]
+  }
+}

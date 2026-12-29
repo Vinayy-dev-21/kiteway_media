@@ -1,0 +1,60 @@
+import { Icon, Logo } from '@/components/ui/Icons'
+import { eyebrow, wrap } from '@/components/ui/styles'
+import { NAV_ITEMS } from '@/data/site'
+
+export default function FooterSection() {
+  return (
+    <footer className="overflow-hidden border-t border-white/15 bg-panel">
+      <div className={`${wrap} pt-12`}>
+        <div className="grid gap-9 sm:grid-cols-2 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
+          <div>
+            <Logo />
+            <p className={`${eyebrow} mt-4 text-brand`}>Plan. Create. Grow.</p>
+          </div>
+
+          <nav aria-label="Footer navigation">
+            <p className={`${eyebrow} mb-2 text-paper`}>Navigate</p>
+            <div className="grid grid-cols-2">
+              {NAV_ITEMS.map(({ label, id }) => (
+                <a key={id} href={`#${id}`} className="flex min-h-11 items-center text-muted hover:text-brand">
+                  {label}
+                </a>
+              ))}
+            </div>
+          </nav>
+
+          <div>
+            <p className={`${eyebrow} mb-3 text-paper`}>Contact</p>
+            <ul className="grid gap-2 text-sm leading-relaxed text-muted">
+              <li>Email: [Email address]</li>
+              <li>Phone: [Phone number]</li>
+              <li>Location: [City, country]</li>
+            </ul>
+          </div>
+
+          <div>
+            <p className={`${eyebrow} mb-3 text-paper`}>Social</p>
+            <ul className="grid gap-2 text-sm leading-relaxed text-muted">
+              <li>Instagram: [Profile link]</li>
+              <li>LinkedIn: [Profile link]</li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 py-4 font-mono text-sm text-muted">
+          <span>© {new Date().getFullYear()} Kiteway Media.</span>
+          <a href="#home" className="flex min-h-11 items-center gap-2 hover:text-brand">
+            BACK TO TOP <Icon />
+          </a>
+        </div>
+
+        <p
+          aria-hidden="true"
+          className="pb-2 text-center text-[clamp(2.35rem,12.2vw,12rem)] leading-[.77] font-bold tracking-[-.095em] whitespace-nowrap text-[#262626]"
+        >
+          KITEWAY MEDIA
+        </p>
+      </div>
+    </footer>
+  )
+}
