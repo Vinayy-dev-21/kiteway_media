@@ -14,7 +14,6 @@ export default function SiteChrome() {
   const [active, setActive] = useState('home')
   const progress = useRef<HTMLDivElement>(null)
   const cursor = useRef<HTMLDivElement>(null)
-  const trail = useRef<HTMLDivElement>(null)
   const menuButton = useRef<HTMLButtonElement>(null)
   const { onMouseMove, onMouseLeave } = useMagnetic()
 
@@ -57,11 +56,8 @@ export default function SiteChrome() {
       cursorFrame = 0
       x += (tx - x) * 0.48
       y += (ty - y) * 0.48
-      px += (tx - px) * 0.19
-      py += (ty - py) * 0.19
       if (cursor.current) cursor.current.style.transform = `translate3d(${x}px,${y}px,0)`
-      if (trail.current) trail.current.style.transform = `translate3d(${px}px,${py}px,0)`
-      if (visible && Math.abs(tx - px) + Math.abs(ty - py) > 0.25) {
+      if (visible && Math.abs(tx - x) + Math.abs(ty - y) > 0.25) {
         cursorFrame = requestAnimationFrame(paintCursor)
       }
     }
@@ -69,7 +65,6 @@ export default function SiteChrome() {
     const hideCursor = () => {
       visible = false
       if (cursor.current) cursor.current.style.opacity = '0'
-      if (trail.current) trail.current.style.opacity = '0'
       cancelAnimationFrame(cursorFrame)
       cursorFrame = 0
     }
@@ -95,7 +90,6 @@ export default function SiteChrome() {
       const interactive = !!event.target.closest('button, a, input, textarea, select, label')
       cursor.current.dataset.interactive = String(interactive)
       cursor.current.style.opacity = '1'
-      if (trail.current) trail.current.style.opacity = interactive ? '.17' : '.42'
       if (!cursorFrame) cursorFrame = requestAnimationFrame(paintCursor)
     }
 
@@ -133,18 +127,22 @@ export default function SiteChrome() {
         className="fixed inset-x-0 top-0 z-[80] h-[2px] origin-left scale-x-0 bg-brand motion-safe:transition-transform motion-safe:duration-150 motion-safe:ease-out"
       />
       <div
-        ref={trail}
-        aria-hidden="true"
-        className="pointer-events-none fixed top-0 left-0 z-[69] hidden opacity-0 transition-opacity duration-200 [@media(hover:hover)_and_(pointer:fine)_and_(prefers-reduced-motion:no-preference)]:block"
-      >
-        <div className="size-3 -translate-x-1/2 -translate-y-1/2 rounded-full border border-brand" />
-      </div>
-      <div
         ref={cursor}
         aria-hidden="true"
         className="group/cursor pointer-events-none fixed top-0 left-0 z-[70] hidden opacity-0 transition-opacity duration-200 [@media(hover:hover)_and_(pointer:fine)_and_(prefers-reduced-motion:no-preference)]:block"
       >
-        <div className="size-[6px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand ring-1 ring-ink transition-transform duration-300 group-data-[interactive=true]/cursor:scale-[2.15] group-data-[interactive=true]/cursor:bg-brand/45" />
+        <svg
+          viewBox="0 0 24 24"
+          className="size-7 -translate-x-1 -translate-y-1 drop-shadow-[0_2px_6px_rgba(255,106,0,0.45)] transition-transform duration-200 group-data-[interactive=true]/cursor:scale-125"
+        >
+          <path
+            d="M4 3l16 7.5-7 2.2-2.2 7L4 3z"
+            fill="#ff6a00"
+            stroke="#080808"
+            strokeWidth="1.75"
+            strokeLinejoin="round"
+          />
+        </svg>
       </div>
 
       <header
