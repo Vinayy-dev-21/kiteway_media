@@ -1,6 +1,6 @@
 import { Icon, Logo } from '@/components/ui/Icons'
 import { eyebrow, wrap } from '@/components/ui/styles'
-import { NAV_ITEMS } from '@/data/site'
+import { CONTACT_DETAILS, NAV_ITEMS } from '@/data/site'
 
 export default function FooterSection() {
   return (
@@ -26,9 +26,11 @@ export default function FooterSection() {
           <div>
             <p className={`${eyebrow} mb-3 text-paper`}>Contact</p>
             <ul className="grid gap-2 text-sm leading-relaxed text-muted">
-              <li>Email: [Email address]</li>
-              <li>Phone: [Phone number]</li>
-              <li>Location: [City, country]</li>
+              {CONTACT_DETAILS.map((item) => (
+                <li key={item.label}>
+                  {item.label}: {item.value}
+                </li>
+              ))}
             </ul>
           </div>
 
