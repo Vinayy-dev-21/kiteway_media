@@ -32,13 +32,13 @@ export default function FooterSection() {
             </ul>
           </div>
 
-          <div>
+          {/* <div>
             <p className={`${eyebrow} mb-3 text-paper`}>Social</p>
             <ul className="grid gap-2 text-sm leading-relaxed text-muted">
               <li>Instagram: [Profile link]</li>
               <li>LinkedIn: [Profile link]</li>
             </ul>
-          </div>
+          </div> */}
         </div>
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 py-4 font-mono text-sm text-muted">

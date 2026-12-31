@@ -68,8 +68,22 @@ export default function InteractiveShowcase() {
   function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     const values = new FormData(event.currentTarget)
+    const name = String(values.get('name') ?? '')
+    const email = String(values.get('email') ?? '')
+    const phone = String(values.get('phone') ?? '')
+    const company = String(values.get('company') ?? '')
+    const selectedService = String(values.get('service') ?? '')
+    const description = String(values.get('description') ?? '')
+
+    const subject = encodeURIComponent(`Kiteway Media Enquiry — ${selectedService}`)
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nPhone: ${phone || 'N/A'}\nCompany: ${company || 'N/A'}\nService: ${selectedService}\n\nProject Description:\n${description}`,
+    )
+
+    const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=workskitewaymedia@gmail.com&su=${subject}&body=${body}`
+    window.open(gmailUrl, '_blank', 'noopener,noreferrer')
     setEnquiry(
-      `Thanks, ${values.get('name')}. Your ${values.get('service')} enquiry was previewed here. No message was sent or stored.`,
+      `Opening Gmail to send this ${selectedService} enquiry to workskitewaymedia@gmail.com.`,
     )
   }
 
@@ -90,11 +104,11 @@ export default function InteractiveShowcase() {
               </h2>
             </div>
             <p className="max-w-[290px] text-base leading-relaxed text-muted">
-              Eight disciplines, one direction: work that moves your brand forward.
+              Six disciplines, one direction: work that moves your brand forward.
             </p>
           </Reveal>
 
-          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-4 lg:auto-rows-fr">
+          <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3 lg:auto-rows-fr">
             {SERVICES.map((item, i) => (
               <button
                 key={item.title}

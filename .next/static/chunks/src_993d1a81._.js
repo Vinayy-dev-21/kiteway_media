@@ -698,52 +698,40 @@ const MARQUEE_WORDS = [
 ];
 const SERVICES = [
     {
+        id: '0',
+        title: 'Digital Marketing',
+        copy: 'Campaigns built around the right audience, the right channels, and results you can measure.',
+        extended: 'From channel planning to paid campaigns and ongoing optimization, we build a clear path from first impression to action.'
+    },
+    {
         id: '1',
         title: 'Social Media Management',
         copy: 'Build your online presence with platform-native content calendars and consistent community growth.',
         extended: 'We shape content calendars, create platform-native posts, and use audience feedback to improve what goes out next.'
     },
     {
+        id: '3',
+        title: 'Branding and Logo Design',
+        copy: 'Build a memorable identity with distinct visual systems and custom logo design.',
+        extended: 'We turn positioning into a visual language, with identity systems, logos, art direction, and guidelines that hold up in the real world.'
+    },
+    {
         id: '5',
         title: 'Creative Content Production',
-        copy: 'Create content that connects — including wedding content creation and travel content creation.',
-        extended: 'From concept and scripting to production and editing, we create still and moving content designed for brands, weddings, and travel.'
-    },
-    {
-        id: '3',
-        title: 'Branding & Design',
-        copy: 'Build a memorable identity with distinct visual systems and logo design.',
-        extended: 'We turn positioning into a visual language, with identity systems, art direction, and guidelines that hold up in the real world.'
-    },
-    {
-        id: '0',
-        title: 'Performance Marketing',
-        copy: 'Turn clicks into customers with targeted digital campaigns and measurable ROI.',
-        extended: 'From channel planning to paid campaigns and ongoing optimization, we build a clear path from first impression to action.'
+        copy: 'Create content that connects across screens, formats, and platforms.',
+        extended: 'From concept and scripting to production and editing, we create still and moving content designed for its intended channel.'
     },
     {
         id: '4',
-        title: 'Website & SEO',
-        copy: 'Get discovered online with fast, thoughtful websites and organic search growth.',
-        extended: 'We connect UX, visual design, development, and technical SEO to build accessible sites that rank and convert across devices.'
+        title: 'Website Development',
+        copy: 'Fast, thoughtful digital experiences that make every click count.',
+        extended: 'We connect UX, visual design, and development to build accessible, high-performing websites that work across devices.'
     },
     {
         id: '2',
-        title: 'Influencer Marketing',
-        copy: 'Connect brands with audiences through authentic creator partnerships and campaigns.',
-        extended: 'We match your brand with the right creators, manage campaign deliverables, and track reach and engagement.'
-    },
-    {
-        id: '5',
-        title: 'Wedding Content Creation',
-        copy: 'Candid, story-driven reels and behind-the-scenes wedding coverage.',
-        extended: 'We capture authentic, ready-to-share vertical video and editorial moments so every celebration lives on beautifully.'
-    },
-    {
-        id: '3',
-        title: 'Travel Content Creation',
-        copy: 'Visual storytelling for destinations, hospitality, and travel brands.',
-        extended: 'From destination reels to resort and experience campaigns, we craft travel content that inspires audiences to book and explore.'
+        title: 'Performance Marketing',
+        copy: 'Turn clicks into customers with targeted digital campaigns and measurable ROI.',
+        extended: 'We pair data-driven targeting with conversion optimization to scale acquisition and maximize return on ad spend.'
     }
 ];
 const PROJECTS = [
@@ -836,25 +824,15 @@ const QUOTES = [
 const CONTACT_DETAILS = [
     {
         label: 'Email',
-        value: '[Email address]'
+        value: 'workskitewaymedia@gmail.com'
     },
     {
         label: 'Phone',
-        value: '[Phone number]'
+        value: '+91 8431885096'
     },
     {
         label: 'Location',
-        value: '[City, country]'
-    },
-    {
-        label: 'Instagram',
-        value: '[Profile link]',
-        isPlaceholderLink: true
-    },
-    {
-        label: 'LinkedIn',
-        value: '[Profile link]',
-        isPlaceholderLink: true
+        value: 'Davangere, Karnataka, India '
     }
 ];
 if (typeof globalThis.$RefreshHelpers$ === 'object' && globalThis.$RefreshHelpers !== null) {
@@ -1978,7 +1956,23 @@ function InteractiveShowcase() {
     function submit(event) {
         event.preventDefault();
         const values = new FormData(event.currentTarget);
-        setEnquiry("Thanks, ".concat(values.get('name'), ". Your ").concat(values.get('service'), " enquiry was previewed here. No message was sent or stored."));
+        var _values_get;
+        const name = String((_values_get = values.get('name')) !== null && _values_get !== void 0 ? _values_get : '');
+        var _values_get1;
+        const email = String((_values_get1 = values.get('email')) !== null && _values_get1 !== void 0 ? _values_get1 : '');
+        var _values_get2;
+        const phone = String((_values_get2 = values.get('phone')) !== null && _values_get2 !== void 0 ? _values_get2 : '');
+        var _values_get3;
+        const company = String((_values_get3 = values.get('company')) !== null && _values_get3 !== void 0 ? _values_get3 : '');
+        var _values_get4;
+        const selectedService = String((_values_get4 = values.get('service')) !== null && _values_get4 !== void 0 ? _values_get4 : '');
+        var _values_get5;
+        const description = String((_values_get5 = values.get('description')) !== null && _values_get5 !== void 0 ? _values_get5 : '');
+        const subject = encodeURIComponent("Kiteway Media Enquiry — ".concat(selectedService));
+        const body = encodeURIComponent("Name: ".concat(name, "\nEmail: ").concat(email, "\nPhone: ").concat(phone || 'N/A', "\nCompany: ").concat(company || 'N/A', "\nService: ").concat(selectedService, "\n\nProject Description:\n").concat(description));
+        const gmailUrl = "https://mail.google.com/mail/?view=cm&fs=1&to=workskitewaymedia@gmail.com&su=".concat(subject, "&body=").concat(body);
+        window.open(gmailUrl, '_blank', 'noopener,noreferrer');
+        setEnquiry("Opening Gmail to send this ".concat(selectedService, " enquiry to workskitewaymedia@gmail.com."));
     }
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Fragment"], {
         children: [
@@ -1997,7 +1991,7 @@ function InteractiveShowcase() {
                                             children: "02 / What we do"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 85,
+                                            lineNumber: 99,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2008,12 +2002,12 @@ function InteractiveShowcase() {
                                                     immediate: true
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 87,
+                                                    lineNumber: 101,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 88,
+                                                    lineNumber: 102,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Words"], {
@@ -2023,37 +2017,37 @@ function InteractiveShowcase() {
                                                     immediate: true
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 89,
+                                                    lineNumber: 103,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 86,
+                                            lineNumber: 100,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 84,
+                                    lineNumber: 98,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                     className: "max-w-[290px] text-base leading-relaxed text-muted",
-                                    children: "Eight disciplines, one direction: work that moves your brand forward."
+                                    children: "Six disciplines, one direction: work that moves your brand forward."
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 92,
+                                    lineNumber: 106,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                            lineNumber: 83,
+                            lineNumber: 97,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "grid gap-3 md:grid-cols-2 lg:grid-cols-4 lg:auto-rows-fr",
+                            className: "grid gap-3 md:grid-cols-2 lg:grid-cols-3 lg:auto-rows-fr",
                             children: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SERVICES"].map((item, i)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
                                     onMouseMove: (e)=>{
                                         if (!window.matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) return;
@@ -2081,7 +2075,7 @@ function InteractiveShowcase() {
                                                     className: "size-8 transition duration-300 group-hover:-translate-y-1 group-hover:rotate-6"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 120,
+                                                    lineNumber: 134,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2092,13 +2086,13 @@ function InteractiveShowcase() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 121,
+                                                    lineNumber: 135,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 119,
+                                            lineNumber: 133,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2109,7 +2103,7 @@ function InteractiveShowcase() {
                                                     children: item.title
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 124,
+                                                    lineNumber: 138,
                                                     columnNumber: 19
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2117,13 +2111,13 @@ function InteractiveShowcase() {
                                                     children: item.copy
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 127,
+                                                    lineNumber: 141,
                                                     columnNumber: 19
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 123,
+                                            lineNumber: 137,
                                             columnNumber: 17
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2132,39 +2126,39 @@ function InteractiveShowcase() {
                                                 className: "size-4"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 132,
+                                                lineNumber: 146,
                                                 columnNumber: 19
                                             }, this)
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 131,
+                                            lineNumber: 145,
                                             columnNumber: 17
                                         }, this)
                                     ]
                                 }, item.title, true, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 99,
+                                    lineNumber: 113,
                                     columnNumber: 15
                                 }, this))
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                            lineNumber: 97,
+                            lineNumber: 111,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                    lineNumber: 82,
+                    lineNumber: 96,
                     columnNumber: 9
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                lineNumber: 78,
+                lineNumber: 92,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$sections$2f$ProcessSection$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {}, void 0, false, {
                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                lineNumber: 184,
+                lineNumber: 198,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
@@ -2179,12 +2173,12 @@ function InteractiveShowcase() {
                             className: "w-full mix-blend-screen [mask-image:radial-gradient(ellipse,black_28%,transparent_70%)]"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                            lineNumber: 194,
+                            lineNumber: 208,
                             columnNumber: 11
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                        lineNumber: 190,
+                        lineNumber: 204,
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2199,7 +2193,7 @@ function InteractiveShowcase() {
                                                 children: "06 / Contact"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 203,
+                                                lineNumber: 217,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2209,20 +2203,20 @@ function InteractiveShowcase() {
                                                         className: "size-1.5 rounded-full bg-brand motion-safe:animate-pulse"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 205,
+                                                        lineNumber: 219,
                                                         columnNumber: 17
                                                     }, this),
                                                     "Accepting new projects"
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 204,
+                                                lineNumber: 218,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 202,
+                                        lineNumber: 216,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2233,12 +2227,12 @@ function InteractiveShowcase() {
                                                 immediate: true
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 210,
+                                                lineNumber: 224,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("br", {}, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 211,
+                                                lineNumber: 225,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$motion$2f$MotionPrimitives$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Words"], {
@@ -2248,13 +2242,13 @@ function InteractiveShowcase() {
                                                 immediate: true
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 212,
+                                                lineNumber: 226,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 209,
+                                        lineNumber: 223,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2262,7 +2256,7 @@ function InteractiveShowcase() {
                                         children: "Tell us what you’re building. Let’s create something extraordinary together."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 214,
+                                        lineNumber: 228,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("dl", {
@@ -2291,7 +2285,7 @@ function InteractiveShowcase() {
                                                         children: item.label
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 227,
+                                                        lineNumber: 241,
                                                         columnNumber: 19
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("dd", {
@@ -2301,37 +2295,37 @@ function InteractiveShowcase() {
                                                                 children: item.value
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                                lineNumber: 231,
+                                                                lineNumber: 245,
                                                                 columnNumber: 21
                                                             }, this),
                                                             item.isPlaceholderLink && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Icon"], {
                                                                 className: "size-3.5 text-brand transition-transform duration-300 group-hover/contact:translate-x-0.5 group-hover/contact:-translate-y-0.5"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                                lineNumber: 233,
+                                                                lineNumber: 247,
                                                                 columnNumber: 23
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 230,
+                                                        lineNumber: 244,
                                                         columnNumber: 19
                                                     }, this)
                                                 ]
                                             }, item.label, true, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 219,
+                                                lineNumber: 233,
                                                 columnNumber: 17
                                             }, this))
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 217,
+                                        lineNumber: 231,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                lineNumber: 201,
+                                lineNumber: 215,
                                 columnNumber: 11
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("form", {
@@ -2400,7 +2394,7 @@ function InteractiveShowcase() {
                                                     ]
                                                 }, void 0, true, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 259,
+                                                    lineNumber: 273,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("input", {
@@ -2412,13 +2406,13 @@ function InteractiveShowcase() {
                                                     className: "min-h-10 w-full min-w-0 border-0 border-b border-white/25 bg-transparent px-0 py-1.5 text-base text-paper transition-colors duration-300 placeholder:text-white/30 focus:border-brand focus:outline-none"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                    lineNumber: 263,
+                                                    lineNumber: 277,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, String(name), true, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 251,
+                                            lineNumber: 265,
                                             columnNumber: 15
                                         }, this);
                                     }),
@@ -2446,7 +2440,7 @@ function InteractiveShowcase() {
                                                 children: "Service Required *"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 281,
+                                                lineNumber: 295,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
@@ -2465,27 +2459,27 @@ function InteractiveShowcase() {
                                                                 children: "Select a service"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                                lineNumber: 292,
+                                                                lineNumber: 306,
                                                                 columnNumber: 19
                                                             }, this),
                                                             __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$data$2f$site$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["SERVICES"].map((item)=>/*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                     children: item.title
                                                                 }, item.title, false, {
                                                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                                    lineNumber: 296,
+                                                                    lineNumber: 310,
                                                                     columnNumber: 21
                                                                 }, this)),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("option", {
                                                                 children: "Multiple services / Not sure yet"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                                lineNumber: 298,
+                                                                lineNumber: 312,
                                                                 columnNumber: 19
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 285,
+                                                        lineNumber: 299,
                                                         columnNumber: 17
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Icon"], {
@@ -2493,19 +2487,19 @@ function InteractiveShowcase() {
                                                         className: "pointer-events-none absolute top-1/2 right-0 -translate-y-1/2 transition-[rotate,color] duration-300 peer-focus:text-brand peer-open:rotate-180"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                        lineNumber: 300,
+                                                        lineNumber: 314,
                                                         columnNumber: 17
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 284,
+                                                lineNumber: 298,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 274,
+                                        lineNumber: 288,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$motion$40$12$2e$43$2e$0_react$2d$dom$40$19$2e$2$2e$4_react$40$19$2e$2$2e$4_$5f$react$40$19$2e$2$2e$4$2f$node_modules$2f$motion$2f$dist$2f$es$2f$react$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["motion"].label, {
@@ -2532,7 +2526,7 @@ function InteractiveShowcase() {
                                                 children: "Project Description *"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 314,
+                                                lineNumber: 328,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("textarea", {
@@ -2543,13 +2537,13 @@ function InteractiveShowcase() {
                                                 className: "w-full min-w-0 resize-none border-0 border-b border-white/25 bg-transparent px-0 py-1.5 text-base text-paper transition-colors duration-300 placeholder:text-white/30 focus:border-brand focus:outline-none"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 317,
+                                                lineNumber: 331,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 307,
+                                        lineNumber: 321,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2557,7 +2551,7 @@ function InteractiveShowcase() {
                                         children: "Demo form. Your details stay on this page and are not sent."
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 326,
+                                        lineNumber: 340,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2571,13 +2565,13 @@ function InteractiveShowcase() {
                                                 className: __TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$styles$2e$ts__$5b$app$2d$client$5d$__$28$ecmascript$29$__["motionArrow"]
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                                lineNumber: 335,
+                                                lineNumber: 349,
                                                 columnNumber: 33
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 329,
+                                        lineNumber: 343,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2586,25 +2580,25 @@ function InteractiveShowcase() {
                                         children: enquiry
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                        lineNumber: 337,
+                                        lineNumber: 351,
                                         columnNumber: 13
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                lineNumber: 241,
+                                lineNumber: 255,
                                 columnNumber: 11
                             }, this)
                         ]
                     }, void 0, true, {
                         fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                        lineNumber: 200,
+                        lineNumber: 214,
                         columnNumber: 9
                     }, this)
                 ]
             }, void 0, true, {
                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                lineNumber: 186,
+                lineNumber: 200,
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("dialog", {
@@ -2644,12 +2638,12 @@ function InteractiveShowcase() {
                                 kind: "close"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                lineNumber: 375,
+                                lineNumber: 389,
                                 columnNumber: 15
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                            lineNumber: 369,
+                            lineNumber: 383,
                             columnNumber: 13
                         }, this),
                         detail.image && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Art$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Art"], {
@@ -2657,7 +2651,7 @@ function InteractiveShowcase() {
                             className: "aspect-[1.8] w-full object-cover"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                            lineNumber: 377,
+                            lineNumber: 391,
                             columnNumber: 30
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -2667,7 +2661,7 @@ function InteractiveShowcase() {
                                     children: detail.category
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 379,
+                                    lineNumber: 393,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
@@ -2676,7 +2670,7 @@ function InteractiveShowcase() {
                                     children: detail.title
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 380,
+                                    lineNumber: 394,
                                     columnNumber: 15
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
@@ -2684,7 +2678,7 @@ function InteractiveShowcase() {
                                     children: detail.copy
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 386,
+                                    lineNumber: 400,
                                     columnNumber: 15
                                 }, this),
                                 detail.service && /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("button", {
@@ -2700,30 +2694,30 @@ function InteractiveShowcase() {
                                         "ENQUIRE ABOUT THIS SERVICE ",
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f2e$pnpm$2f$next$40$15$2e$5$2e$31_$40$types$2b$node$40$22_ec8f8780483aaf79166711281216e79f$2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$Icons$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["Icon"], {}, void 0, false, {
                                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                            lineNumber: 396,
+                                            lineNumber: 410,
                                             columnNumber: 46
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                                    lineNumber: 388,
+                                    lineNumber: 402,
                                     columnNumber: 17
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                            lineNumber: 378,
+                            lineNumber: 392,
                             columnNumber: 13
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                    lineNumber: 368,
+                    lineNumber: 382,
                     columnNumber: 11
                 }, this)
             }, void 0, false, {
                 fileName: "[project]/src/components/sections/InteractiveShowcase.tsx",
-                lineNumber: 349,
+                lineNumber: 363,
                 columnNumber: 7
             }, this)
         ]
