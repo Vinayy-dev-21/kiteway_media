@@ -26,7 +26,9 @@ export default function FooterSection() {
           <div>
             <p className={`${eyebrow} mb-3 text-paper`}>Contact</p>
             <ul className="grid gap-2 text-sm leading-relaxed text-muted">
-              {CONTACT_DETAILS.map((item) => (
+              {CONTACT_DETAILS.filter(
+                (item) => item.label !== 'Instagram' && item.label !== 'LinkedIn',
+              ).map((item) => (
                 <li key={item.label}>
                   {item.label}: {item.value}
                 </li>
@@ -34,13 +36,41 @@ export default function FooterSection() {
             </ul>
           </div>
 
-          {/* <div>
+          <div>
             <p className={`${eyebrow} mb-3 text-paper`}>Social</p>
-            <ul className="grid gap-2 text-sm leading-relaxed text-muted">
-              <li>Instagram: [Profile link]</li>
-              <li>LinkedIn: [Profile link]</li>
-            </ul>
-          </div> */}
+            <div className="flex items-center gap-3">
+              <a
+                href="https://www.instagram.com/kitewaymedia/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-brand hover:text-ink"
+              >
+                <Icon kind="instagram" className="size-4" />
+              </a>
+              <a
+                href={
+                  CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value.startsWith('http')
+                    ? CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value
+                    : '#contact'
+                }
+                target={
+                  CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value.startsWith('http')
+                    ? '_blank'
+                    : undefined
+                }
+                rel={
+                  CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value.startsWith('http')
+                    ? 'noopener noreferrer'
+                    : undefined
+                }
+                aria-label="LinkedIn"
+                className="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-brand hover:text-ink"
+              >
+                <Icon kind="linkedin" className="size-4" />
+              </a>
+            </div>
+          </div>
         </div>
 
         <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/15 py-4 font-mono text-sm text-muted">

@@ -208,7 +208,7 @@ export const QUOTES: QuoteItem[] = [
 export const CONTACT_DETAILS: ContactDetail[] = [
   { label: 'Email', value: 'workskitewaymedia@gmail.com' },
   { label: 'Phone', value: '+91 8431885096' },
-  { label: 'Location', value: 'Davangere, Karnataka, India ' },
-  // { label: 'Instagram', value: 'https://www.instagram.com/kitewaymedia/' },
-  // { label: 'LinkedIn', value: '[Profile link]', isPlaceholderLink: true },
+  { label: 'Location', value: 'Karnataka · India' },
+  { label: 'Instagram', value: 'https://www.instagram.com/kitewaymedia/' },
+  { label: 'LinkedIn', value: 'https://www.linkedin.com/in/kiteway-media-824a0a459', isPlaceholderLink: true },
 ]

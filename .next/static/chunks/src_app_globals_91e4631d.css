@@ -147,7 +147,6 @@
     --text-7xl--line-height: 1;
     --text-8xl: 6rem;
     --text-8xl--line-height: 1;
-    --font-weight-normal: 400;
     --font-weight-medium: 500;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
@@ -848,11 +847,6 @@
     height: calc(var(--spacing) * 2);
   }
 
-  .size-3\.5 {
-    width: calc(var(--spacing) * 3.5);
-    height: calc(var(--spacing) * 3.5);
-  }
-
   .size-4 {
     width: calc(var(--spacing) * 4);
     height: calc(var(--spacing) * 4);
@@ -1421,16 +1415,6 @@
     background-color: var(--color-panel);
   }
 
-  .bg-panel\/80 {
-    background-color: rgba(18, 18, 18, .8);
-  }
-
-  @supports (color: color-mix(in lab, red, red)) {
-    .bg-panel\/80 {
-      background-color: color-mix(in oklab, var(--color-panel) 80%, transparent);
-    }
-  }
-
   .bg-panel\/90 {
     background-color: rgba(18, 18, 18, .9);
   }
@@ -1730,10 +1714,6 @@
     line-height: var(--tw-leading, var(--text-xs--line-height));
   }
 
-  .text-\[10px\] {
-    font-size: 10px;
-  }
-
   .text-\[11px\] {
     font-size: 11px;
   }
@@ -1841,11 +1821,6 @@
     font-weight: var(--font-weight-medium);
   }
 
-  .font-normal {
-    --tw-font-weight: var(--font-weight-normal);
-    font-weight: var(--font-weight-normal);
-  }
-
   .font-semibold {
     --tw-font-weight: var(--font-weight-semibold);
     font-weight: var(--font-weight-semibold);
@@ -1899,11 +1874,6 @@
   .tracking-\[-\.095em\] {
     --tw-tracking: -.095em;
     letter-spacing: -.095em;
-  }
-
-  .tracking-\[\.2em\] {
-    --tw-tracking: .2em;
-    letter-spacing: .2em;
   }
 
   .tracking-\[\.5em\] {
@@ -2005,11 +1975,6 @@
 
   .mix-blend-screen {
     mix-blend-mode: screen;
-  }
-
-  .shadow-\[0_0_12px_\#ff6a00\] {
-    --tw-shadow: 0 0 12px var(--tw-shadow-color, #ff6a00);
-    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
   }
 
   .shadow-\[0_0_16px_\#ff6a00\] {
@@ -2221,16 +2186,6 @@
 
     :is(:where(.group):hover .group-hover\:text-ink) {
       color: var(--color-ink);
-    }
-
-    :is(:where(.group\/contact):hover .group-hover\/contact\:translate-x-0\.5) {
-      --tw-translate-x: calc(var(--spacing) * .5);
-      translate: var(--tw-translate-x) var(--tw-translate-y);
-    }
-
-    :is(:where(.group\/contact):hover .group-hover\/contact\:-translate-y-0\.5) {
-      --tw-translate-y: calc(var(--spacing) * -.5);
-      translate: var(--tw-translate-x) var(--tw-translate-y);
     }
 
     :is(:where(.group\/contact):hover .group-hover\/contact\:text-\[\#ff9850\]) {

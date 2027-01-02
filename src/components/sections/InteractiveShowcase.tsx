@@ -229,7 +229,9 @@ export default function InteractiveShowcase() {
               Tell us what you’re building. Let’s create something extraordinary together.
             </p>
             <dl className="mt-5 grid w-full max-w-xl gap-2 text-sm text-paper">
-              {CONTACT_DETAILS.map((item, i) => (
+              {CONTACT_DETAILS.filter(
+                (item) => item.label !== 'Instagram' && item.label !== 'LinkedIn',
+              ).map((item, i) => (
                 <motion.div
                   key={item.label}
                   initial={reduced ? false : { opacity: 0.18, y: 10 }}
@@ -243,13 +245,42 @@ export default function InteractiveShowcase() {
                   </dt>
                   <dd className="flex items-center gap-2 font-medium text-paper/90 transition-colors duration-300 group-hover/contact:text-paper">
                     <span>{item.value}</span>
-                    {item.isPlaceholderLink && (
-                      <Icon className="size-3.5 text-brand transition-transform duration-300 group-hover/contact:translate-x-0.5 group-hover/contact:-translate-y-0.5" />
-                    )}
                   </dd>
                 </motion.div>
               ))}
             </dl>
+            <div className="mt-4 flex items-center gap-3">
+              <a
+                href="https://www.instagram.com/kitewaymedia/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-brand hover:text-ink"
+              >
+                <Icon kind="instagram" className="size-4" />
+              </a>
+              <a
+                href={
+                  CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value.startsWith('http')
+                    ? CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value
+                    : '#contact'
+                }
+                target={
+                  CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value.startsWith('http')
+                    ? '_blank'
+                    : undefined
+                }
+                rel={
+                  CONTACT_DETAILS.find((c) => c.label === 'LinkedIn')?.value.startsWith('http')
+                    ? 'noopener noreferrer'
+                    : undefined
+                }
+                aria-label="LinkedIn"
+                className="grid size-10 place-items-center rounded-full bg-paper text-ink transition hover:bg-brand hover:text-ink"
+              >
+                <Icon kind="linkedin" className="size-4" />
+              </a>
+            </div>
           </div>
 
           <form
